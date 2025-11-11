@@ -1,0 +1,53 @@
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Compiled files
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+
+# CUDA files
+*.ptx
+*.cubin
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dataset files
+benchmarks/datasets/*.fvecs
+benchmarks/datasets/*.ivecs
+benchmarks/datasets/*.tar.gz
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+#env
+venv/
+
+# Testing
+*.gcov
+*.gcda
+*.gcno
+
+# OS
+.DS_Store
+Thumbs.db
+
