@@ -862,19 +862,6 @@ valgrind --leak-check=full ./test_kmeans_tree
 cuda-memcheck ./test_gpu_search
 ```
 
-## Citation
-
-If you use GATH-ANN in your research, please cite:
-
-```bibtex
-@software{gath-ann,
-  title = {GATH-ANN: GPU-Accelerated Tree-Graph Hybrid for Approximate Nearest Neighbor Search},
-  author = {Your Name},
-  year = {2024},
-  url = {https://github.com/your-repo/gath-ann},
-  note = {Extension of FLANN (Muja \& Lowe, 2014)}
-}
-```
 
 ### References
 
@@ -902,4 +889,3 @@ For issues, questions, or contributions:
 
 ---
 
-**Happy Searching!** 🚀
